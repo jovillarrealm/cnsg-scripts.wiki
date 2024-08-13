@@ -22,5 +22,9 @@ Por ejemplo, el entorno de pruebas tiene las extensiones más viejas de sse2 y a
 
 Si estoy corriendo dos cosas a la vez, y son desde dos entornos de conda y quiero seguir haciendo cosas pero poder estar pendiente de las cosas que dejé corriendo y tampoco me quiero complicar tanto la vida, uso tmux.
 
+    sudo yum install tmux
+
+y me dejan en paz.
+
 Uno consigue un cheatsheet de tmux, como el de opensource, y empieza a abrir panes.
 [osdc_cheatsheet-tmux-2021.6.25.pdf](https://github.com/user-attachments/files/16601419/osdc_cheatsheet-tmux-2021.6.25.pdf)
