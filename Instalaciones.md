@@ -1,3 +1,10 @@
+En este documento, cuando se habla de agregar algo manuelmente al PATH, usualmente se refiere a agregar la linea a .bashrc porque .profile no parece hacer nada. toca mirar si hay conflictos con otros usuarios?
+
+En todo caso, registrar algo manualmente involucra agregar la línea dada al .bashrc y luego correr (asumiendo que estamos en ~).
+
+    . .bashrc
+
+
 ## Instalar fastANI con conda
 
 Después de estrellar la cabeza contra los package managers de CentOS 7 despues de alcanzar EOL, a menos que quiera perder la sanidad moviendo versiones de libc y retrasar mucho el entorno, 
@@ -16,7 +23,11 @@ Uno sabe que es la versión adecuada si la CPU tiene las extensiones que aparece
 
     lscpu | grep -EI 'sse2|avx|avx2|avx512F|avx512BW' 
 
-Por ejemplo, el entorno de pruebas tiene las extensiones más viejas de sse2 y avx, por lo que la versión descargada de dashing2 termina en _savx
+Por ejemplo, el entorno de pruebas tiene las extensiones más viejas de sse2 y avx, por lo que la versión descargada de dashing2 termina en _savx.
+
+    export PATH="$PATH:$HOME/sof/dashing2"
+
+
 
 ## Instalar tmux porque manejar tantas cosas a la vez
 
@@ -28,3 +39,9 @@ y me dejan en paz.
 
 Uno consigue un cheatsheet de tmux, como el de opensource, y empieza a abrir panes.
 [osdc_cheatsheet-tmux-2021.6.25.pdf](https://github.com/user-attachments/files/16601419/osdc_cheatsheet-tmux-2021.6.25.pdf)
+
+## CLIs de ncbi
+
+Ya que hubo una actualización grande y ahora será necesario andar documentando esto también se usan los binarios descargados de [los CLIs de la NCBI](https://www.ncbi.nlm.nih.gov/datasets/docs/v2/download-and-install/). Y se registran manualmente en el path.
+
+    export PATH="$PATH:$HOME/sof/datancbi"
