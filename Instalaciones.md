@@ -17,3 +17,10 @@ Uno sabe que es la versión adecuada si la CPU tiene las extensiones que aparece
     lscpu | grep -EI 'sse2|avx|avx2|avx512F|avx512BW' 
 
 Por ejemplo, el entorno de pruebas tiene las extensiones más viejas de sse2 y avx, por lo que la versión descargada de dashing2 termina en _savx
+
+## Instalar tmux porque manejar tantas cosas a la vez
+
+Si estoy corriendo dos cosas a la vez, y son desde dos entornos de conda y quiero seguir haciendo cosas pero poder estar pendiente de las cosas que dejé corriendo y tampoco me quiero complicar tanto la vida, uso tmux.
+
+Uno consigue un cheatsheet de tmux, como el de opensource, y empieza a abrir panes.
+[osdc_cheatsheet-tmux-2021.6.25.pdf](https://github.com/user-attachments/files/16601419/osdc_cheatsheet-tmux-2021.6.25.pdf)
