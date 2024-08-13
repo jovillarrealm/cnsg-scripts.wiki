@@ -1,8 +1,16 @@
+## Anotaciones iniciales
+
+
+### Aclaración PATH
 En este documento, cuando se habla de agregar algo manuelmente al PATH, usualmente se refiere a agregar la linea a .bashrc porque .profile no parece hacer nada. toca mirar si hay conflictos con otros usuarios?
 
 En todo caso, registrar algo manualmente involucra agregar la línea dada al .bashrc y luego correr (asumiendo que estamos en ~).
 
     . .bashrc
+
+### Aclaración CentOS
+
+Dado que CentOS alcanzó EOL, se usa [esto para que yum siga funcionando.](https://www.tecmint.com/fix-cannot-find-a-valid-baseurl-for-repo/)
 
 
 ## Instalar fastANI con conda
@@ -29,9 +37,10 @@ Por ejemplo, el entorno de pruebas tiene las extensiones más viejas de sse2 y a
 
 
 
-## Instalar tmux porque manejar tantas cosas a la vez
+## Instalar tmux
 
-Si estoy corriendo dos cosas a la vez, y son desde dos entornos de conda y quiero seguir haciendo cosas pero poder estar pendiente de las cosas que dejé corriendo y tampoco me quiero complicar tanto la vida, uso tmux.
+Si estoy corriendo dos cosas a la vez, y son desde dos entornos de conda y quiero seguir haciendo cosas pero poder estar pendiente de las cosas que dejé corriendo y tampoco me quiero complicar tanto la vida y aaaaaaaaaaaaaaa.... 
+Uso tmux, si voy a manejar tanta vaina.
 
     sudo yum install tmux
 
