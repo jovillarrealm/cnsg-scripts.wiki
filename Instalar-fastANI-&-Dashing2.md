@@ -12,6 +12,6 @@ y ya con eso activado, toca crear y activar un entorno con fastANI ()
 
 Dashing2 viene precompilado para diferentes CPUs con diferentes extensiones. No toca sino descargar la versión adecuada para la CPU desde [el github.](https://github.com/dnbaker/dashing2-binaries)
 
-Uno sabe que es la versión adecuada si la CPU tiene las extensiones que aparecen descritas ahí en el github. Si uno no sabe las extensiones de la CPU, puede usar grep o algo para buscarlas desde lscpu.
+Uno sabe que es la versión adecuada si la CPU tiene las extensiones que aparecen descritas ahí en el github. Si uno no sabe las extensiones de la CPU, puede usar grep o algo para buscarlas desde `lscpu`.
 
-`lscpu | grep 'sse2|avx|avx2|avx512F|avx512BW' `
+    lscpu | grep 'sse2|avx|avx2|avx512F|avx512BW' 
