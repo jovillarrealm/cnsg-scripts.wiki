@@ -14,4 +14,6 @@ Dashing2 viene precompilado para diferentes CPUs con diferentes extensiones. No 
 
 Uno sabe que es la versión adecuada si la CPU tiene las extensiones que aparecen descritas ahí en el github. Si uno no sabe las extensiones de la CPU, puede usar grep o algo para buscarlas desde `lscpu`.
 
-    lscpu | grep -E 'sse2|avx|avx2|avx512F|avx512BW' 
+    lscpu | grep -EI 'sse2|avx|avx2|avx512F|avx512BW' 
+
+Por ejemplo, el entorno de pruebas tiene las extensiones más viejas de sse2 y avx, por lo que la versión descargada de dashing2 termina en _savx
