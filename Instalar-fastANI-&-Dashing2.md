@@ -1,0 +1,17 @@
+## Instalar fastANI con conda
+
+Después de estrellar la cabeza contra los package managers de CentOS 7 despues de alcanzar EOL, a menos que quiera perder la sanidad moviendo versiones de libc y retrasar mucho el entorno, 
+Si toca instalar conda, seguir https://conda.io/projects/conda/en/latest/user-guide/install/index.html
+y ya con eso activado, toca crear y activar un entorno con fastANI ()
+
+    conda create -n nombre_entorno -c conda-forge -c bioconda fastani
+    conda activate nombre_entorno
+    fastANI -h
+
+## Instalar Dashing2
+
+Dashing2 viene precompilado para diferentes CPUs con diferentes extensiones. No toca sino descargar la versión adecuada para la CPU desde [el github.](https://github.com/dnbaker/dashing2-binaries)
+
+Uno sabe que es la versión adecuada si la CPU tiene las extensiones que aparecen descritas ahí en el github. Si uno no sabe las extensiones de la CPU, puede usar grep o algo para buscarlas desde lscpu.
+
+`lscpu | grep 'sse2|avx|avx2|avx512F|avx512BW' `
