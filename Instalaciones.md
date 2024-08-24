@@ -62,5 +62,6 @@ Ya que hubo una actualización grande y ahora será necesario andar documentando
     # Without GPU acceleration for sketching
     cargo install --path .
 o 
+
     # With GPU acceleration for sketching
     cargo install --features cuda-sketch --path .
