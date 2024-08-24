@@ -54,3 +54,13 @@ Uno consigue un cheatsheet de tmux, como el de opensource, y empieza a abrir pan
 Ya que hubo una actualización grande y ahora será necesario andar documentando esto también se usan los binarios descargados de [los CLIs de la NCBI](https://www.ncbi.nlm.nih.gov/datasets/docs/v2/download-and-install/). Y se registran manualmente en el path.
 
     export PATH="$PATH:$HOME/sof/datancbi"
+
+## Instalar Hypergen
+    git clone https://github.com/wh-xu/Hyper-Gen.git
+    cd Hyper-Gen
+
+    # Without GPU acceleration for sketching
+    cargo install --path .
+o 
+    # With GPU acceleration for sketching
+    cargo install --features cuda-sketch --path .
