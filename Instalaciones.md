@@ -56,6 +56,7 @@ Ya que hubo una actualización grande y ahora será necesario andar documentando
     export PATH="$PATH:$HOME/sof/datancbi"
 
 ## Instalar Hypergen
+Pues lo que digan [aquí.](https://github.com/wh-xu/Hyper-Gen)
     git clone https://github.com/wh-xu/Hyper-Gen.git
     cd Hyper-Gen
 
