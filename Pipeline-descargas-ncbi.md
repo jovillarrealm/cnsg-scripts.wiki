@@ -15,3 +15,8 @@ Accession, Organism Infraspecific Names Strain,Organism Name,Organism Infraspeci
 Las primeras 3 columnas van a ser usadas como nombres de archivos en el siguiente script.
 
 El punto es tener un control de esas primeras 3 columnas
+
+## Tsv Downloader
+
+A partir de un tsv ya depurado, descarga, y renombra archivos al directorio GENOMIC en donde se especifique
+
