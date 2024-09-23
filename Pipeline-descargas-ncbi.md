@@ -18,5 +18,8 @@ El punto es tener un control de esas primeras 3 columnas
 
 ## Tsv Downloader
 
-A partir de un tsv ya depurado, descarga, y renombra archivos al directorio GENOMIC en donde se especifique
+A partir de un tsv ya depurado, descarga, y renombra archivos al directorio GENOMIC en donde se especifique. Realiza deduplicación según un prefijo configurable.
+
+Es decir, si tengo redundancia de GCF y GCA, por defecto prefiere los GCF, y si no existe uno, descarga los GCA. Si toca preferir GCA, pues entonces solo se van a descargar GCA.
+
 
